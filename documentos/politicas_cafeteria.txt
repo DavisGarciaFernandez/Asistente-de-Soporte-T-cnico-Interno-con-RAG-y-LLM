@@ -1,0 +1,13 @@
+=== Políticas de la Cafetería - Oficina Lima ===
+
+Menú Semanal:
+El menú se publica cada lunes en el canal de Slack #anuncios-lima.
+Los viernes son de "Viernes de Pizza" a partir de la 1:00 PM.
+
+Horarios:
+La cafetería está abierta de 8:00 AM a 5:00 PM.
+El servicio de almuerzo es de 12:00 PM a 3:00 PM.
+
+Normas:
+Por favor, limpia tu mesa después de usarla.
+El microondas es solo para calentar comida, no para cocinar.
