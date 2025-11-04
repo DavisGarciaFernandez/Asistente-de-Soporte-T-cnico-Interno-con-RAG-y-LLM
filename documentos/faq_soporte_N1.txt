@@ -1,0 +1,13 @@
+=== Preguntas Frecuentes - Soporte Nivel 1 ===
+
+Pregunta: ¿Cómo reseteo mi contraseña del sistema principal?
+Respuesta: Para resetear tu contraseña, debes ir al portal de autoservicio en https://login.miempresa.com y hacer clic en "¿Olvidaste tu contraseña?". Recibirás un enlace a tu correo corporativo.
+
+Pregunta: No puedo acceder a la VPN. ¿Qué hago?
+Respuesta: 1. Asegúrate de tener la última versión del cliente VPN (GlobalProtect v5.2). 2. Reinicia tu router de casa. 3. Si el problema persiste, levanta un ticket en el portal de soporte con el código de error exacto.
+
+Pregunta: ¿Cómo solicito acceso a una nueva carpeta compartida?
+Respuesta: El acceso a carpetas compartidas debe ser solicitado por tu gerente de área. El gerente debe enviar un correo a 'accesos@miempresa.com' indicando tu nombre de usuario y la ruta completa de la carpeta.
+
+Pregunta: Mi monitor no da señal.
+Respuesta: Verifica que el cable HDMI o DisplayPort esté firmemente conectado tanto al monitor como a tu laptop (o docking station). Prueba desenchufar y volver a enchufar el cable de poder del monitor.
