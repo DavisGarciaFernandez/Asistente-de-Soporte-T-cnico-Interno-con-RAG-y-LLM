@@ -1,0 +1,13 @@
+Guía Rápida: Solución Error 401 "No Autorizado"
+
+Descripción:
+Este error ocurre cuando el token de sesión (JWT) del usuario ha expirado o es inválido. Es común en los productos Alpha y Gamma.
+
+Pasos para el Agente de Soporte (Nivel 1):
+1.  Pedir al usuario que borre la caché de su navegador.
+2.  Instruir al usuario que cierre sesión completamente.
+3.  Pedir al usuario que vuelva a iniciar sesión.
+
+Si el problema persiste después de estos 3 pasos:
+* Verificar si el usuario está usando un marcador (bookmark) antiguo. Debe acceder desde el portal principal.
+* Si nada funciona, escalar a Nivel 2 (Equipo de Backend) e incluir el 'trace_id' del error. No intente resetear la contraseña del usuario, ya que no es un problema de credenciales.
